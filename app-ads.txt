@@ -1,4 +1,1 @@
-# app-ads.txt de Encuéntralo
-# Sustituye pub-0000000000000000 por tu ID de editor de AdMob
-# (AdMob → Configuración → Información de la cuenta → ID de editor).
-google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-3838390599866299, DIRECT, f08c47fec0942fa0
